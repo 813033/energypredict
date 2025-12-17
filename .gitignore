@@ -1,0 +1,20 @@
+# Python 垃圾檔
+__pycache__/
+*.pyc
+
+# 虛擬環境 (如果有)
+venv/
+.venv/
+env/
+
+# IDE 設定檔
+.vscode/
+.idea/
+
+# 如果你的 output 資料夾裡都是跑出來的圖片/結果，建議也忽略
+output/
+data/
+*.csv
+*.xlsx
+*.png
+*.jpg
